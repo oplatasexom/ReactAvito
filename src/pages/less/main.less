@@ -1,0 +1,79 @@
+// compress: true
+
+/* wars */
+@import "wars";
+
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: @white;
+    color: @black;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: "Roboto", sans-serif;
+
+    &.no-scroll {
+        overflow: hidden;
+    }
+}
+
+h1, h2, h3, h4 {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+.page {
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1170px;
+    padding: 0 12px;
+    margin: 0 auto;
+}
+
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+    gap: 40px;
+
+    margin-top: 25px;
+}
+
+.main-title {
+    margin-top: 45px;
+    color: @black;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.not-found {
+    margin-top: 50px;
+}
+
+
+
+/* imports */
+@import "blocks/header";
+@import "blocks/btn";
+@import "blocks/search";
+@import "blocks/products";
+@import "blocks/sidebar";
+@import "blocks/media";
+@import "blocks/single-product";

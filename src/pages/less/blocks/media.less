@@ -1,0 +1,79 @@
+// main: ../main.less
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 930px;
+    }
+
+
+    .search_input {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .main {
+        flex-direction: column
+    }
+
+    .services-items {
+        justify-content: space-between;
+        flex-direction: row;
+    }
+}
+
+@media (max-width: 991px) {
+    .container {
+        max-width: 730px;
+    }
+
+    .search_input__btn {
+        padding: 18px 30px;
+    }
+
+    .products {
+        grid-template-columns: repeat(3, 250px);
+        gap: 20px 13px;
+    }
+}
+
+@media (max-width: 786px) {
+    .container {
+        max-width: 100%;
+    }
+
+    .header-btns {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .products {
+        grid-template-columns: repeat(3, 200px);
+        gap: 15px 10px;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 655px) {
+    .products {
+        grid-template-columns: repeat(2, 250px);
+    }
+
+    .services-items {
+        justify-content: space-between;
+        flex-direction: column;
+    }
+
+    .product {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 450px) {
+    .products {
+        grid-template-columns: repeat(1, 280px);
+        justify-content: center;
+    }
+}

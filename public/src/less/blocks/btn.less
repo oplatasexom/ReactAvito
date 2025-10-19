@@ -1,0 +1,52 @@
+// main: ../main.less
+
+.btn {
+    display: flex;
+    align-items: center;
+    background-color: @blue;
+    color: @white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: background-color, .2s ease;
+
+    &:hover {
+        background-color: lighten(@blue, 5%);
+    }
+
+    &.log-in_btn {
+        background: none;
+        color: @black;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    &.search_input__btn {
+        border-radius: 0 5px 5px 0;
+        padding: 18px 20px;
+        font-size: 16px;
+
+        img {
+            margin-right: 10px;
+        }
+
+        &:hover {
+        background-color: @blue;
+    }
+    }
+
+    &.big-btn {
+        padding: 20px 72px;
+
+        @media (max-width: 991px) {
+            padding: 15px 65px;
+        }
+    }
+
+}
